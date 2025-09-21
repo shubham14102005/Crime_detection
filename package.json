@@ -1,0 +1,30 @@
+{
+  "name": "crime-detection-app",
+  "version": "1.0.0",
+  "description": "A MERN stack application for Criminal Modus Operandi (M.O.) Database System",
+  "scripts": {
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:start\"",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:start": "cd frontend && npm start",
+    "backend:start": "cd backend && npm start",
+    "frontend:build": "cd frontend && npm run build",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "setup-db": "cd backend && npm run setup-db",
+    "create-admin": "cd backend && npm run create-admin"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "crime-detection",
+    "mern-stack",
+    "mongodb",
+    "express",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC"
+}
